@@ -3,7 +3,7 @@ palette = 1={red}
 palette = 2={green}
 palette = 3={yellow}
 palette = 4={blue}
-palette = 5={pink}
+palette = 5={keyword}
 palette = 6={cyan}
 palette = 7={ansi-white}
 palette = 8={ansi-bright-black}
@@ -11,12 +11,12 @@ palette = 9={red}
 palette = 10={green}
 palette = 11={yellow}
 palette = 12={blue}
-palette = 13={pink}
+palette = 13={keyword}
 palette = 14={cyan}
 palette = 15={ansi-bright-white}
 background = {editor}
 foreground = {text}
-cursor-color = {link}
+cursor-color = {cursor}
 cursor-text = {editor}
 selection-background = {selection}
 selection-foreground = {text}
