@@ -27,9 +27,9 @@ theme = light:Knurl Poster Light,dark:Knurl Poster Dark
 
 [Rex](https://www.superlogical.com/rex) reads the same files. Download and unpack [knurl.tar.gz](https://github.com/knurl-theme/ghostty/releases/latest/download/knurl.tar.gz), import the themes you want in **Settings > Themes > Import Theme**, then choose one under **Light Mode** and one under **Dark Mode**.
 
-## Siblings
+## Themes
 
-Poster, Brass, Enamel and Patina. Each one's color takes the selection and magenta. The other terminal colors are the same in all four, so programs look the same whichever you choose.
+Poster, Brass, Enamel and Patina. Each theme's main color is used for the selection and magenta. The other terminal colors are the same in all four, so programs look the same whichever you choose.
 
 ## Develop
 
