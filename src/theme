@@ -16,7 +16,7 @@ palette = 14={cyan}
 palette = 15={ansi-bright-white}
 background = {editor}
 foreground = {text}
-cursor-color = {link}
+cursor-color = {cursor}
 cursor-text = {editor}
 selection-background = {selection}
 selection-foreground = {text}
