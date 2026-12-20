@@ -18,6 +18,10 @@ Then choose one for light and one for dark in `~/.config/ghostty/config`, and re
 theme = light:Knurl Cobalt Light,dark:Knurl Cobalt Dark
 ```
 
+## Rex
+
+[Rex](https://www.superlogical.com/rex) reads the same files. Download and unpack [knurl.tar.gz](https://github.com/knurl-theme/ghostty/releases/latest/download/knurl.tar.gz), import the themes you want in **Settings > Themes > Import Theme**, then choose one under **Light Mode** and one under **Dark Mode**.
+
 ## Accents
 
 Cobalt, Copper, Garnet and Malachite. The accent colors the cursor and selection. The sixteen terminal colors are the same in all four, so programs look the same whichever you choose.
