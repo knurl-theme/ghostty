@@ -1,0 +1,22 @@
+{
+	"light": {
+		"editor": "gray-100",
+		"text": "gray-32",
+		"selection": "selected",
+		"on-fill": "gray-100",
+		"ansi-black": "gray-23",
+		"ansi-white": "gray-50",
+		"ansi-bright-black": "gray-54",
+		"ansi-bright-white": "gray-56"
+	},
+	"dark": {
+		"editor": "gray-20",
+		"text": "gray-87",
+		"selection": "mark",
+		"on-fill": "gray-100",
+		"ansi-black": "gray-44",
+		"ansi-white": "gray-87",
+		"ansi-bright-black": "gray-65",
+		"ansi-bright-white": "gray-100"
+	}
+}
