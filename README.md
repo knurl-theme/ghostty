@@ -2,12 +2,9 @@
 
 Mid-century modernism for the working desk. A theme for [Ghostty](https://ghostty.org), in light and dark.
 
-<a href="https://knurl-theme.github.io">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/poster-dark.webp">
-    <img src="docs/screenshots/poster-light.webp" alt="Ghostty in Knurl Poster">
-  </picture>
-</a>
+[![Ghostty in Knurl Poster, light and dark](https://knurl-theme.github.io/ghostty/readme.webp)](https://knurl-theme.github.io/#ghostty)
+
+[See all four themes](https://knurl-theme.github.io/#ghostty)
 
 ## Install
 
